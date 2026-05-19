@@ -1,4 +1,4 @@
-Electronic stopwatch for the AVR processors. The display shows time information in the decimal system in the form MM:SS:DD, where MM are minutes, SS are seconds, DD are hundredths of seconds.
+Electronic stopwatch for AVR microcontrollers. The display shows time information in the decimal system in the form MM:SS:DD, where MM are minutes, SS are seconds, DD are hundredths of seconds.
 
 The stopwatch is controlled by buttons. 3 different buttons mean START, STOP and RESET.
 
