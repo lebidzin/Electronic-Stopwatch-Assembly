@@ -8,4 +8,6 @@ Implemented debounce and edge detection to prevent unintended repeated presses
 
 Written in AVR Assembly for the ATmega328P / Arduino Uno.
 
+The code is in **main.asm**
+
 Atmel AVR User manual + Instruction set - https://robotics.ee.uwa.edu.au/nano/doc/Atmel-AVR-InstructionSet.pdf
